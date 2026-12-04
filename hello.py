@@ -1,5 +1,5 @@
-from datetime import datetime
+import platform
 
-print("Workflow is running!")
-print(f"Current Time: {datetime.now()}")
 print("Hello Atul")
+print("OS:", platform.system())
+print("Workflow Successful")
